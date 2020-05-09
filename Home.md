@@ -1,0 +1,1 @@
+This is an independent senior options project (2020). The primary goal is to create a basic neural network using few third party libraries in an attempt to better visualize and show the inner structure of a neural network. 
